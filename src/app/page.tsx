@@ -71,10 +71,10 @@ export default function HomePage() {
           <div className="mb-16 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
             <div>
               <h2 className="text-4xl font-display font-bold text-forest-700 mb-4">
-                This Month's Rarest Finds
+                This Month&rsquo;s Rarest Finds
               </h2>
               <p className="text-lg text-charcoal/60 font-body">
-                Hand-selected specimens for the collector's garden
+                Hand-selected specimens for the collector&rsquo;s garden
               </p>
             </div>
             <Link href="/rarest" className="font-body font-500 text-forest-700 hover:text-gold-500 whitespace-nowrap">
@@ -145,7 +145,7 @@ export default function HomePage() {
       <section className="section-padding bg-cream-50">
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-display font-bold text-forest-700 mb-6">
-            Get Monthly Curator's Picks
+            Get Monthly Curator&rsquo;s Picks
           </h2>
           <p className="text-lg text-charcoal/60 font-body mb-8">
             Receive exclusive access to rare specimens and expert care tips
